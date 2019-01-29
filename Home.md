@@ -1,3 +1,8 @@
+***
+
+![](https://github.com/m-division-2018-2019/Team-5/blob/master/KLE-Tech-logo.png)
+
+***
 ## Student Details
 
 |Sl.No.|    Names   |  Roll. No.  | USN | Contact No.|
@@ -7,3 +12,5 @@
 |3|Shreyas Potdar|1305|01fe18bcs206|9482532845|
 |4|Shradha Virupakshar|1302|01fe19bcs203|7338366823|
 
+
+***
