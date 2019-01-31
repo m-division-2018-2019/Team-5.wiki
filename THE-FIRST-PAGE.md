@@ -5,16 +5,4 @@
 Welcome to the Team-5 wiki!
 
 ***
-> 
-
-| MY FIRST TABLE|
-|---------------|
-|---------------|
-|---------------|
-
-
-FIRST WIKI ACCOUNT
-
-# SURAJ## DANDIN### HUBLI
-> > 
 
