@@ -30,6 +30,21 @@ Fig 3. Current Prototype[2]
 
 Team of students from Singapore Polytechnic made a prototype of automatic braille to help the visually impaired to 'read' messages in public.
 
+![](https://github.com/m-division-2018-2019/Team-5/blob/master/singapore_braille.jpg)
+
+Fig. 4 Prototype of the Braille Machine[3]
+
+***
+
+**4. Perkin's Brailler**
+
+A Braille typewriter, produced by David Abraham, modernized to a 'SMART Brailler' by David S Morgan.
+
+![](https://upload.wikimedia.org/wikipedia/commons/d/d9/Perkins_SMART_brailler.jpg)
+
+Fig 5. SMART Brailler[4]
+
+***
 
 
 
@@ -40,5 +55,12 @@ Webpages:
 [1] Author: Trish Robichaud & Changing Paces, Title: Photo-to-Braille translator To Make Reading Easier For Visually Impaired. 
 https://changingpaces.com/uae-students-invent-photo-to-braille-translator-to-make-reading-easier-for-visually-impaired/
 
-[2] Author: Maya Wei-Hass, Title: This Device Translates Text To Braille in Real Time, Date: May 8, 2017.
+[2] Author: Maya Wei-Hass, Title: This Device Translates Text To Braille in Real Time, Date of Publish: May 8, 2017.
 https://www.smithsonianmag.com/innovation/device-translates-text-braille-real-time-180963171/
+
+[3] Author: emikaeuphoriaa, Title: Automatic Braille: English Text to Braille Mechanism.  
+https://www.instructables.com/id/Automatic-Braille-English-text-to-Braille-mechanis/
+
+[4] Author: Unknown, Date of Publish: 14 January 2019.  
+https://en.wikipedia.org/wiki/Perkins_Brailler  
+https://www.youtube.com/watch?v=KziSCSC_Rko
