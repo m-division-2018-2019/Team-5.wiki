@@ -45,6 +45,9 @@ A Braille typewriter, produced by David Abraham, modernized to a 'SMART Brailler
 Fig 5. SMART Brailler[4]
 
 ***
+|Sl.No|Components|Working Principle|Links|
+|---|----|-----|----|
+
 
 
 
