@@ -20,7 +20,7 @@ Portable reading device developed by students at UAE University in Al Ain can tr
 
 ![](https://github.com/m-division-2018-2019/Team-5/blob/master/two-hands-on-a-refreshable-braille-display.jpg)
 
-Fig 1 Prototype of the Translator[1]
+Fig 1. Prototype of the Translator[1]
 
 ***
 
@@ -30,11 +30,11 @@ Team Tactile from MIT, designed and constructed a braille translator as a projec
 
 ![](https://thumbs-prod.si-cdn.com/g6H_5JqcCKPYjYJqOahn4RqQR34=/fit-in/1072x0/https://public-media.si-cdn.com/filer/6b/6f/6b6fae60-992e-4834-856b-ead2ddbebce2/makemit1.jpg)
 
-Fig 2.1 Initial Prototype[2]
+Fig 2.1. Initial Prototype[2]
 
 ![](https://thumbs-prod.si-cdn.com/ke9pXLQVal60HtA3UUgFkI4NXm8=/800x600/filters:no_upscale()/https://public-media.si-cdn.com/filer/e1/e7/e1e7223d-f714-47e9-9b8e-8f3eb6aa67cd/currentprototype1.jpg)
 
-Fig 2.2 Current Prototype[2]
+Fig 2.2. Current Prototype[2]
 
 ***
 
@@ -44,7 +44,7 @@ Team of students from Singapore Polytechnic made a prototype of automatic braill
 
 ![](https://github.com/m-division-2018-2019/Team-5/blob/master/singapore_braille.jpg)
 
-Fig 3 Prototype of the Braille Machine[3]
+Fig 3. Prototype of the Braille Machine[3]
 
 ***
 
@@ -54,7 +54,7 @@ A Braille typewriter, produced by David Abraham, modernized to a 'SMART Brailler
 
 ![](https://upload.wikimedia.org/wikipedia/commons/d/d9/Perkins_SMART_brailler.jpg)
 
-Fig 4 SMART Brailler[4]
+Fig 4. SMART Brailler[4]
 
 ***
 |Sl.No|Components|Working Principle|Links|
