@@ -11,8 +11,6 @@ Here are a few refernces:
 2. This video gives us an idea of how a blind individual faces problems in public  https://www.youtube.com/watch?v=fYLdlO96uaM
 
 
-
-
 ***
 ### Existing Solutions for the Problem/Need
 
@@ -62,14 +60,15 @@ Fig 5. SMART Brailler[4]
 |Sl.No|Components|Working Principle|Links|
 |---|----|-----|----|
 |    | Mechanical/Electrical|    |   |
-|1| Arduino | The arduino board is a micro controller, programmable the way you need using C language. It has digital input/output pins in which 6 can be used as PWM(Pulse Width Modulation) outputs| https://www.arduino.cc/en/guide/introduction |
-|2| Braille cells | A cell having 6 'dots' which display the braille font. | https://people.howstuffworks.com/braille1.htm |
-|3| Servo Motor | Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. | https://circuitdigest.com/article/servo-motor-basics |
-|4| Battery | A battery works on the oxidation and reduction reaction of an electrolyte with metals. | https://www.electrical4u.com/battery-working-principle-of-batteries/ |
-|5| Optical Character Recognition | Optical character recognition (also optical character reader, OCR) is the mechanical or electronic conversion of images of typed, handwritten or printed text into machine-encoded text. | https://en.wikipedia.org/wiki/Optical_character_recognition |
-|6| LED Lights | It is a p–n junction diode that emits light when activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons | https://www.toppr.com/bytes/principles-of-led/ |
+|1| Arduino (ELectrical) | The arduino board is a micro controller, programmable the way you need using C language. It has digital input/output pins in which 6 can be used as PWM(Pulse Width Modulation) outputs| https://www.arduino.cc/en/guide/introduction |
+|2| Braille cells(Mechanical) | A cell having 6 'dots' which display the braille font. | https://people.howstuffworks.com/braille1.htm |
+|3| Servo Motor(Mechanical)| Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. | https://circuitdigest.com/article/servo-motor-basics |
+|4| Battery(Electrical) | A battery works on the oxidation and reduction reaction of an electrolyte with metals. | https://www.electrical4u.com/battery-working-principle-of-batteries/ |
+|5| Optical Character Recognition(Software) | Optical character recognition (also optical character reader, OCR) is the mechanical or electronic conversion of images of typed, handwritten or printed text into machine-encoded text. | https://en.wikipedia.org/wiki/Optical_character_recognition |
+|6| LED Lights(Electrical) | It is a p–n junction diode that emits light when activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons | https://www.toppr.com/bytes/principles-of-led/ |
 
 
+***
 
 
 
