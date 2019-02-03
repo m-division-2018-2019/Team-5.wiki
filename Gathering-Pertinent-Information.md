@@ -2,6 +2,17 @@
 
 ### Introduction
 
+A person with impaired vision faces difficult to independently roam among the community. The society too, has begun to recognize the need to help the disabled in leading life independently and treating them as equals. People gifted with good vision may not notice the difficulty a person with impaired vision faces, just to read signs or directions on the street. Therefore, there is need to introduce devices for blinds in public, which would enable a literate blind to 'read' the braille font.
+
+Apart from braille books and documents, braille can be used for pharmaceutical packaging, menus, receipts or bills etc. Braille fonts are being implemented in trains, elevators, air planes but if a blind individual has a device of his own which could transcript languages into braille in real time, it would change the person's life. 
+
+Here are a few refernces:  
+1. The following video addresses the importance of braille fonts  https://www.youtube.com/watch?v=HQo-wmQSy20
+2. This video gives us an idea of how a blind individual faces problems in public  https://www.youtube.com/watch?v=fYLdlO96uaM
+
+
+
+
 ***
 ### Existing Solutions for the Problem/Need
 
